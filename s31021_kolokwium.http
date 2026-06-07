@@ -1,0 +1,6 @@
+@s31021_kolokwium_HostAddress = http://localhost:5284
+
+GET {{s31021_kolokwium_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
